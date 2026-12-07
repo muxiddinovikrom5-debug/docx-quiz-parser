@@ -1,0 +1,48 @@
+{
+  "name": "docx-quiz-parser",
+  "version": "0.1.0",
+  "description": "Convert DOCX, PDF and TXT files into multiple-choice quiz questions",
+  "type": "module",
+  "main": "./src/index.js",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "default": "./src/index.js"
+    }
+  },
+  "files": [
+    "src"
+  ],
+  "sideEffects": false,
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "quiz",
+    "docx",
+    "pdf",
+    "parser",
+    "education",
+    "multiple-choice",
+    "omml",
+    "uzbek"
+  ],
+  "author": "Ikromjon Mukhiddinov",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/muxiddinovikrom5-debug/docx-quiz-parser.git"
+  },
+  "dependencies": {
+    "@xmldom/xmldom": "^0.9.12",
+    "jszip": "^3.10.2",
+    "pdfjs-dist": "^6.5.438"
+  },
+  "devDependencies": {
+    "pdf-lib": "^1.17.1"
+  },
+  "engines": {
+    "node": ">=22.13"
+  }
+}
